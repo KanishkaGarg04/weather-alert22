@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Weather Alert</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🌦 AI Weather Alert System</h1>
+    <p>Enter your city to check weather risks:</p>
+    <input type="text" id="cityInput" placeholder="Enter city" value="{{ city }}">
+    <button onclick="checkWeather()">Check Weather</button>
+
+    <div id="result" class="card hidden">
+      <h2 id="cityName"></h2>
+      <p><strong>Condition:</strong> <span id="condition"></span></p>
+      <p><strong>Temperature:</strong> <span id="temperature"></span> °C</p>
+      <p><strong>Risk Level:</strong> <span id="risk"></span></p>
+      <p><strong>AI Message:</strong> <span id="message"></span></p>
+      <p id="emailStatus"></p>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
